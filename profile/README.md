@@ -1,7 +1,7 @@
 <h1 align="center">ThreeIndex Solutions</h1>
 
 <p align="center">
-  <strong>AI-first software development company in Ahmedabad, India.</strong><br>
+  <strong>AI-first custom software development company in Ahmedabad, India.</strong><br>
   Custom software and AI development for web, mobile and SaaS, with code you own.
 </p>
 
