@@ -1,4 +1,12 @@
-<h1 align="center">ThreeIndex Solutions</h1>
+<p align="center">
+  <a href="https://www.threeindex.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThreeIndex-Solutions/.github/main/profile/assets/logo-light.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThreeIndex-Solutions/.github/main/profile/assets/logo-dark.png">
+      <img alt="ThreeIndex" src="https://raw.githubusercontent.com/ThreeIndex-Solutions/.github/main/profile/assets/logo-dark.png" width="360">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <strong>AI-first custom software development company in Ahmedabad, India.</strong><br>
