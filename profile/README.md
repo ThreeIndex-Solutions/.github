@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://www.threeindex.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThreeIndex-Solutions/.github/main/profile/assets/logo-light.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThreeIndex-Solutions/.github/main/profile/assets/logo-dark.png">
-      <img alt="ThreeIndex" src="https://raw.githubusercontent.com/ThreeIndex-Solutions/.github/main/profile/assets/logo-dark.png" width="360">
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.threeindex.com/assets/images/logo-light.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://www.threeindex.com/assets/images/logo-dark.png">
+      <img alt="ThreeIndex" src="https://www.threeindex.com/assets/images/logo-dark.png" width="360">
     </picture>
   </a>
 </p>
