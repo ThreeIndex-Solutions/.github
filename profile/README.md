@@ -63,6 +63,15 @@ Need engineers on your team? [Hire developers from ThreeIndex](https://www.three
 
 See [case studies](https://www.threeindex.com/case-studies) of products we have shipped, and read our [engineering blog](https://www.threeindex.com/blog).
 
+## Open source
+
+| Project | What it does |
+| --- | --- |
+| [git-pinverity](https://github.com/ThreeIndex-Solutions/git-pinverity) | Stops commits and pushes made with the wrong Git identity |
+| [Numberglyph](https://github.com/threeindex/numberglyph) | A mind-reading number game you can [play in your browser](https://threeindex.github.io/numberglyph/) |
+
+Demos and experiments live on our second account, [github.com/threeindex](https://github.com/threeindex).
+
 ## Tech we use
 
 `Python` `TypeScript` `JavaScript` `React` `Next.js` `Angular` `Node.js` `.NET` `Java` `Go` `PHP / Laravel` `React Native` `Flutter` `PostgreSQL` `AWS` `Azure` `GCP` `Docker` `Kubernetes` `OpenAI` `Claude` `LangChain`
