@@ -26,7 +26,11 @@
 
 ## About us
 
-**ThreeIndex** (ThreeIndex Solutions) is a custom software and AI development company, founded in 2020 and based in Ahmedabad, India. A team of 44+ engineers and designers builds web, mobile, SaaS, cloud and AI products for clients worldwide. We ship working software every two weeks, and clients keep ownership of their repositories and cloud accounts.
+ThreeIndex Solutions is a software and AI engineering company in Ahmedabad, India. This is where we publish the tools we build for ourselves and think other developers will find useful.
+
+Our client work spans 126+ projects: healthcare integrations, AI voice agents, multi-tenant SaaS, live sports scoring, point of sale, finance dashboards and more. Most of that code belongs to our clients, so you will not find it here. What you will find is the tooling behind it.
+
+Start with [git-pinverity](https://github.com/ThreeIndex-Solutions/git-pinverity), which stops a commit before it goes out under the wrong name or email. Issues and pull requests are welcome.
 
 Read more on our [about page](https://www.threeindex.com/about) or see how we work in [AIDLC, our AI-first delivery process](https://www.threeindex.com/aidlc).
 
